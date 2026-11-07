@@ -1,6 +1,63 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>papernothankyou</title>
-  </channel>
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>papernothankyou</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Sat, 07 Nov 2026 17:58:24 +0100</pubDate>
+            <sparkle:version>174</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Einlesen</h3>
+<ul>
+<li>Neben PDFs und Bildern jetzt auch Word, Excel, PowerPoint, OpenDocument, Pages/Numbers/Keynote, Text, HTML, CSV und E-Rechnungen (XRechnung).</li>
+<li>Unten links zeigt ein kleiner Ring, was gerade passiert: Text lesen, einordnen, ablegen.</li>
+<li>Eine einzelne Datei kann das Einlesen nicht mehr dauerhaft aufhalten. Hintergrundarbeit der KI macht Platz, sobald ein neues Dokument kommt.</li>
+<li>Über der Liste steht, wie viele Dokumente neu sind und wie viele zu prüfen – ein Klick filtert.</li>
+</ul>
+<h3>Einordnen</h3>
+<ul>
+<li>Erst entscheiden, dann einmal ablegen – die Datei liegt sofort dort, wo die App sie zeigt.</li>
+<li>Nummern aus deinen Basisinfos (Kunden-, Vertrags-, Versicherungsnummer, Kennzeichen) helfen beim Einsortieren.</li>
+<li>Feste Nummern wie IBAN oder Kundennummer werden als Ordnerregel vorgeschlagen – mit Info, in welchen Briefen sie stehen. Übernommen wird nur, was du bestätigst.</li>
+<li>Ein Klick auf die Kategorie am Dokument öffnet den passenden Ordner.</li>
+</ul>
+<h3>Basisinfos (früher „Über mich“)</h3>
+<ul>
+<li>Ein übersichtliches Dokument mit Bereichen: Haushalt, Angehörige, Wohnen, Fahrzeuge, Arbeit, Konten, Verträge, Gesundheit, Behörden.</li>
+<li>Erzählen per Mikrofon; neue Dokumente ergänzen fehlende Nummern von selbst – nur, was wirklich im Brief steht.</li>
+</ul>
+<h3>Absender</h3>
+<ul>
+<li>Derselbe Absender bekommt von Anfang an denselben Namen.</li>
+<li>Zusammenfassen über gleiche IBAN, Gläubiger-ID oder Internetadresse; Vorschläge direkt über den Absender-Ordnern.</li>
+<li>Für neue Absender schlägt die App einen verständlichen Namen oder eine bestehende Gruppe vor. Gruppen haben ein eigenes „Erkennen an“.</li>
+</ul>
+<h3>Wichtige Daten</h3>
+<ul>
+<li>Feste Felder in klaren Gruppen (Betrag, Zeitraum, Nummern, Zahlung …) statt wechselnder Bezeichnungen. Leeres und 0 € fallen weg.</li>
+<li>Selbst eintragen und bearbeiten. Vorhandene Dokumente werden einmal ohne KI aufgeräumt.</li>
+</ul>
+<h3>Außerdem</h3>
+<ul>
+<li>Einstellungen als eigenes Fenster; einheitliche Knöpfe in der ganzen App.</li>
+<li>Neuer Mac mit Archiv in iCloud: Der Datenbankordner wird angelegt – keine Fehlermeldung mehr beim Einrichten.</li>
+<li>Beenden hängt nicht mehr, wenn in den Einstellungen etwas offen ist.</li>
+<li>Löschen meldet, wenn eine Datei nicht in den Papierkorb gelegt werden konnte.</li>
+</ul>
+]]></description>
+            <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou-1.1.zip" length="7071490" type="application/octet-stream" sparkle:edSignature="NA6hkcMXwN8V+ic7jiwoZJKd0JxXqvYa3sSJuhVVXMbfQHhzBxPOCkOodfB5RLVLvOeAJ2uZr7+4/0KFcjmmDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou174-96.delta" sparkle:deltaFrom="96" length="2695902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+ApX20nZrFpNKGiuVKY8C5DT+BLq2DULmXbiAEs5NjgIK9dp8IfRPlDVKgm1i/2mfFkyccU6kuJw6J+PyAPyDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0</title>
+            <pubDate>Mon, 02 Nov 2026 22:59:52 +0100</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou-1.0.zip" length="6112372" type="application/octet-stream" sparkle:edSignature="MrvfrPXS/Gik92RTL4ugdLlZV0jm1f1iCwEWKFr86PmSYA0kH5BIf7u22G+qTPrDdgCV9k1c3DkkSUV5+6AvCQ=="/>
+        </item>
+    </channel>
 </rss>
