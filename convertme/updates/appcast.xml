@@ -3,6 +3,17 @@
     <channel>
         <title>ConvertMe</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Wed, 11 Nov 2026 13:32:34 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://sparetimeprojects.github.io/convertme/updates/ConvertMe-1.1.zip" length="56490711" type="application/octet-stream" sparkle:edSignature="h8usE+khZDAgbB7tBg81wpsGGJccMJusstO43CZ4Rwb7RH618PA6uaEygz5GiLL6RuFVWiEMSk1Bv1wQX7EfBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/convertme/updates/ConvertMe4-3.delta" sparkle:deltaFrom="3" length="429174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LLBNrymglmHFKPCVskfgaNtI3SyhwLuThTND6MhcVGzn+hNDZBdSQl77EtiJH3uO7LwYbguKm0H07aX31rc6CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Tue, 03 Nov 2026 21:04:42 +0100</pubDate>
             <sparkle:version>3</sparkle:version>
