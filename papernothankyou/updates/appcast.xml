@@ -3,6 +3,47 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Tue, 08 Dec 2026 23:41:06 +0100</pubDate>
+            <sparkle:version>214</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Neu: Finanzen</h3>
+<ul>
+<li>Eigene Seite „Finanzen“ gleich unter „Alle Dokumente“: Bereiche (z. B. je Person), laufende Kosten nach Monat, Jahr und gesamt, auf Knopfdruck alle Monate nebeneinander.</li>
+<li>Oben auf einen Blick: Ausgaben, Einnahmen und was bleibt.</li>
+<li>Verträge lassen sich als „bereits gekündigt“ markieren. Angebote und Vorverträge zählen nicht als Rechnung.</li>
+<li>„Im Blick“ als Tabelle wie in Excel – auf Wunsch als .xlsx-Datei gesichert.</li>
+</ul>
+<h3>Neu: Konten</h3>
+<ul>
+<li>Kontoauszüge als CSV, CAMT oder MT940 einlesen; Umsätze bekommen klare Namen und Kategorien und werden mit deinen Briefen abgeglichen.</li>
+<li>Rückerstattungen werden der passenden Abbuchung zugeordnet.</li>
+<li>Alles bleibt verschlüsselt auf diesem Mac. Die App kann nur lesen.</li>
+</ul>
+<h3>Nummern, Fristen, Steuer</h3>
+<ul>
+<li>Nummern gegliedert wie deine Ordner, Person und Fahrzeug zuerst, nur die wichtigen – ein Klick kopiert, der Rest steckt im Rechtsklick.</li>
+<li>Fristen mit „Läuft ab“ (Ausweis, TÜV …), Kündigungs-Assistent mit fertigem Brief, Kalender-Termin und QR-Code zum Bezahlen.</li>
+<li>Das Steuerpaket bleibt je Jahr gespeichert und führt sich selbst nach – deine Änderungen bleiben.</li>
+</ul>
+<h3>Einlesen und Einordnen</h3>
+<ul>
+<li>E-Mails: Was im Fach in Apple Mail liegt, wird bei jedem Start einmal abgeholt (abschaltbar unter Einstellungen › Allgemein).</li>
+<li>Teilen-Menü, Finder-Dienst „In papernothankyou ablegen“ und eine Schnellsuche von überall (⌥⇧Leertaste).</li>
+<li>Tabellen und Spalten werden viel genauer erkannt – digitale PDFs in Sekunden.</li>
+<li>Absender sicherer erkannt; Gehaltsabrechnungen, Strom, Versicherung & Co. mit festen Feldern.</li>
+<li>„Einfach erklärt“: ein Brief in drei kurzen Sätzen, auf Wunsch vorgelesen.</li>
+</ul>
+<h3>Hilfe und Einstellungen</h3>
+<ul>
+<li>Das „?“ oben rechts startet eine geführte Tour durch die App, die Sprechblase daneben beantwortet Fragen.</li>
+<li>Einstellungen aufgeräumt: Seltenes und Technisches erscheint erst mit „Erweitert“.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.2/papernothankyou-1.2.zip" length="133663187" type="application/octet-stream" sparkle:edSignature="R6gdlZx+4P4d5D+cea2PZxlAoSdSiNskOru/YB9ZIP6nggM+i/rPxpEnS9jIJnj3lWGn0gwPb9rjsrM1DL8QCw=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Sat, 07 Nov 2026 17:58:24 +0100</pubDate>
             <sparkle:version>174</sparkle:version>
