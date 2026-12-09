@@ -3,6 +3,35 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Wed, 09 Dec 2026 23:39:50 +0100</pubDate>
+            <sparkle:version>222</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Einlesen</h3>
+<ul>
+<li>Die Leiste unten zeigt beim Einlesen über die ganze Breite die fünf Schritte – Lesen, Einordnen, Prüfen, Ablegen, Merken. Ein feiner Strich wandert gleichmäßig mit.</li>
+<li>Links in der Ablage ein ruhiger Ring für den ganzen Stapel, mit Datei und „2 von 5“.</li>
+<li>Die App lernt, wie lange jeder Schritt dauert – der Fortschritt rückt gleichmäßig vor, statt zu springen.</li>
+<li>„Anhalten“ legt das angefangene Dokument unverändert zurück in den Eingang; es wird später ganz neu mit KI eingeordnet. Bis du auf „Weiter“ klickst, bleibt das Einlesen angehalten.</li>
+</ul>
+<h3>Alle Dokumente</h3>
+<ul>
+<li>Neu eingelesene, neu gelesene und neu einsortierte Dokumente zählen wieder als neu und stehen oben.</li>
+</ul>
+<h3>Außerdem</h3>
+<ul>
+<li>Finanzen: Mit geöffnetem Dokument rutscht die Seite nicht mehr unter Seitenleiste und Dokument – bei wenig Platz lässt sie sich seitlich schieben.</li>
+<li>Weicher Übergang über der Ablagefläche in der Seitenleiste.</li>
+<li>Der Hinweis zum Arbeitsspeicher ist dezenter.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.3/papernothankyou-1.3.zip" length="133704453" type="application/octet-stream" sparkle:edSignature="7+Q+ls3pLf/TOKKc401GEFbga5PhgJW79XTgA5WqFyw1h+6F8TkZL/V6XvZVqtfwpsWzdqNz15tmyjsXjU5ODg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou222-214.delta" sparkle:deltaFrom="214" length="1739478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wyXYyrRUTTcJYiP9s7OyARVgPxsIB5F5AhX2bjzYn0oqvyjcNBm4HYHoFn59cfVPeaZotrOUEPWL7vjgnBM1Bw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Tue, 08 Dec 2026 23:41:06 +0100</pubDate>
             <sparkle:version>214</sparkle:version>
@@ -91,14 +120,6 @@
             <sparkle:deltas>
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou174-96.delta" sparkle:deltaFrom="96" length="2695902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+ApX20nZrFpNKGiuVKY8C5DT+BLq2DULmXbiAEs5NjgIK9dp8IfRPlDVKgm1i/2mfFkyccU6kuJw6J+PyAPyDA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 02 Nov 2026 22:59:52 +0100</pubDate>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou-1.0.zip" length="6112372" type="application/octet-stream" sparkle:edSignature="MrvfrPXS/Gik92RTL4ugdLlZV0jm1f1iCwEWKFr86PmSYA0kH5BIf7u22G+qTPrDdgCV9k1c3DkkSUV5+6AvCQ=="/>
         </item>
     </channel>
 </rss>
