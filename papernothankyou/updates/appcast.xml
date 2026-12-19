@@ -3,6 +3,47 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.4</title>
+            <pubDate>Sat, 19 Dec 2026 15:09:21 +0100</pubDate>
+            <sparkle:version>358</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.4/papernothankyou-1.4.zip" length="135241962" type="application/octet-stream" sparkle:edSignature="DwtsscfMYsqAcgwxjewTeOeXnlyw8dJScE0U9oY5nEcucTyXUEnuD/GXQLofM4pm5s13k9E5r5ipi4WRXpPmBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou358-222.delta" sparkle:deltaFrom="222" length="4629526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PDki/IlGY4ODiWjEncAhRN9W9fInUDcjpCuDvTF/rqBWkV2FKA6SF8upkufowg1Mkg2YNlc99pzk2LCMwnIjCQ=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou358-214.delta" sparkle:deltaFrom="214" length="4773018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VtFccd0RpfQiupSYZBhqjdnzJneM7DgRKvJgDt837qQMEMLgAqGV+vlV4NPWquNGED9+bTtzu4yio4mWtmO7BA=="/>
+            </sparkle:deltas>
+            <description><![CDATA[<h3>Finanzen</h3>
+<ul>
+<li>Übersicht mit zwei Blöcken: Einnahmen (dauerhaft, sonstige) und Ausgaben (feste Kosten, weitere Ausgaben) – jeder Posten lässt sich aufklappen.</li>
+<li>Briefe und Buchungen zählen gleich: Ein Brief mit seiner Abbuchung ist ein Eintrag, vorne zeigen zwei kleine Zeichen, was vorhanden ist.</li>
+<li>Ein Klick auf einen Namen öffnet seine Serie – auch bei Filialen mit verschiedenen Schreibweisen. Serien lassen sich dauerhaft trennen.</li>
+<li>Monatsansicht zeigt nur, was in diesem Monat war. Briefe zählen im Monat ihres Datums; Verteilen auf den Abrechnungszeitraum gibt es auf Wunsch im Serien-Fenster.</li>
+<li>Neuer Reiter „Aufschlüsselung“: Ein Klick auf eine Kategorie zeigt sie gesammelt je Händler oder als einzelne Umsätze, zuletzt „In Umsätze zeigen“.</li>
+<li>Rechnung teilen: Rückzahlungen einer Ausgabe zuordnen – dann zählt nur dein Anteil, und Rückzahlungen gelten nicht als Einnahme.</li>
+<li>Leichte Streifen zum Verfolgen der Zeilen, flüssigeres Aufklappen.</li>
+</ul>
+<h3>Dokumente</h3>
+<ul>
+<li>Neue Angaben-Leiste: Absender und Titel eintippen mit passenden Vorschlägen, Ordner als Baum, „Speichern &amp; einsortieren“ (⌘S).</li>
+<li>Übersicht mit Kennzahl-Kacheln; Unterordner können zu Objekten mit eigener Übersicht werden.</li>
+<li>Ein Dokument kann zusätzlich in anderen Ordnern erscheinen (Rechtsklick › Auch zeigen in).</li>
+<li>Gescannte Seiten werden automatisch richtig herum gedreht und auf A4-Breite gebracht.</li>
+<li>Vertragsverlauf mit allen Briefen eines Vertrags, Preiserhöhungen als kleine Kapsel.</li>
+</ul>
+<h3>Konten und Sicherheit</h3>
+<ul>
+<li>Bank verbinden: die richtige Adresse der Bank wird nach der Bankleitzahl von selbst eingetragen.</li>
+<li>Sicherungen wahlweise verschlüsselt; viele weitere Schutzmaßnahmen beim Einlesen, Teilen und Löschen.</li>
+</ul>
+<h3>Außerdem</h3>
+<ul>
+<li>Einstellungen im Kachel-Design, Kündigung per Mail oder als Brief nach DIN 5008.</li>
+<li>Trenner ziehen läuft ruhig und ohne Ruckeln; schmale Listen weichen sauber aus.</li>
+</ul>
+]]></description>
+        </item>
+        <item>
             <title>1.3</title>
             <pubDate>Wed, 09 Dec 2026 23:39:50 +0100</pubDate>
             <sparkle:version>222</sparkle:version>
@@ -71,55 +112,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.2/papernothankyou-1.2.zip" length="133663187" type="application/octet-stream" sparkle:edSignature="R6gdlZx+4P4d5D+cea2PZxlAoSdSiNskOru/YB9ZIP6nggM+i/rPxpEnS9jIJnj3lWGn0gwPb9rjsrM1DL8QCw=="/>
-        </item>
-        <item>
-            <title>1.1</title>
-            <pubDate>Sat, 07 Nov 2026 17:58:24 +0100</pubDate>
-            <sparkle:version>174</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Einlesen</h3>
-<ul>
-<li>Neben PDFs und Bildern jetzt auch Word, Excel, PowerPoint, OpenDocument, Pages/Numbers/Keynote, Text, HTML, CSV und E-Rechnungen (XRechnung).</li>
-<li>Unten links zeigt ein kleiner Ring, was gerade passiert: Text lesen, einordnen, ablegen.</li>
-<li>Eine einzelne Datei kann das Einlesen nicht mehr dauerhaft aufhalten. Hintergrundarbeit der KI macht Platz, sobald ein neues Dokument kommt.</li>
-<li>Über der Liste steht, wie viele Dokumente neu sind und wie viele zu prüfen – ein Klick filtert.</li>
-</ul>
-<h3>Einordnen</h3>
-<ul>
-<li>Erst entscheiden, dann einmal ablegen – die Datei liegt sofort dort, wo die App sie zeigt.</li>
-<li>Nummern aus deinen Basisinfos (Kunden-, Vertrags-, Versicherungsnummer, Kennzeichen) helfen beim Einsortieren.</li>
-<li>Feste Nummern wie IBAN oder Kundennummer werden als Ordnerregel vorgeschlagen – mit Info, in welchen Briefen sie stehen. Übernommen wird nur, was du bestätigst.</li>
-<li>Ein Klick auf die Kategorie am Dokument öffnet den passenden Ordner.</li>
-</ul>
-<h3>Basisinfos (früher „Über mich“)</h3>
-<ul>
-<li>Ein übersichtliches Dokument mit Bereichen: Haushalt, Angehörige, Wohnen, Fahrzeuge, Arbeit, Konten, Verträge, Gesundheit, Behörden.</li>
-<li>Erzählen per Mikrofon; neue Dokumente ergänzen fehlende Nummern von selbst – nur, was wirklich im Brief steht.</li>
-</ul>
-<h3>Absender</h3>
-<ul>
-<li>Derselbe Absender bekommt von Anfang an denselben Namen.</li>
-<li>Zusammenfassen über gleiche IBAN, Gläubiger-ID oder Internetadresse; Vorschläge direkt über den Absender-Ordnern.</li>
-<li>Für neue Absender schlägt die App einen verständlichen Namen oder eine bestehende Gruppe vor. Gruppen haben ein eigenes „Erkennen an“.</li>
-</ul>
-<h3>Wichtige Daten</h3>
-<ul>
-<li>Feste Felder in klaren Gruppen (Betrag, Zeitraum, Nummern, Zahlung …) statt wechselnder Bezeichnungen. Leeres und 0 € fallen weg.</li>
-<li>Selbst eintragen und bearbeiten. Vorhandene Dokumente werden einmal ohne KI aufgeräumt.</li>
-</ul>
-<h3>Außerdem</h3>
-<ul>
-<li>Einstellungen als eigenes Fenster; einheitliche Knöpfe in der ganzen App.</li>
-<li>Neuer Mac mit Archiv in iCloud: Der Datenbankordner wird angelegt – keine Fehlermeldung mehr beim Einrichten.</li>
-<li>Beenden hängt nicht mehr, wenn in den Einstellungen etwas offen ist.</li>
-<li>Löschen meldet, wenn eine Datei nicht in den Papierkorb gelegt werden konnte.</li>
-</ul>
-]]></description>
-            <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou-1.1.zip" length="7071490" type="application/octet-stream" sparkle:edSignature="NA6hkcMXwN8V+ic7jiwoZJKd0JxXqvYa3sSJuhVVXMbfQHhzBxPOCkOodfB5RLVLvOeAJ2uZr7+4/0KFcjmmDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou174-96.delta" sparkle:deltaFrom="96" length="2695902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+ApX20nZrFpNKGiuVKY8C5DT+BLq2DULmXbiAEs5NjgIK9dp8IfRPlDVKgm1i/2mfFkyccU6kuJw6J+PyAPyDA=="/>
-            </sparkle:deltas>
         </item>
     </channel>
 </rss>
