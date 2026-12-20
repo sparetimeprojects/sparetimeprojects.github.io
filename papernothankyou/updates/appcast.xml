@@ -3,6 +3,31 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.5</title>
+            <pubDate>Sun, 20 Dec 2026 01:03:38 +0100</pubDate>
+            <sparkle:version>368</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Ordner mit Claude</h3>
+<ul>
+<li>Einstellungen › Ordner › „Ordner vorschlagen“ öffnet Claude Desktop: Claude macht Vorschläge, du bestätigst sie in der App als neuen Ordnerbaum mit klar markierten Änderungen.</li>
+<li>„Mit Claude neu aufbauen“: Claude fragt Schritt für Schritt alles Nötige ab und schlägt einen ganz neuen Ordnerbaum mit Unterordnern vor.</li>
+<li>Claude sieht nur Ordnernamen, Beschreibungen und wie viele Dokumente darin liegen – keine Dokumente.</li>
+</ul>
+<h3>Dokumente</h3>
+<ul>
+<li>Löschempfehlung: Werbung, leere Seiten und reine Begleitschreiben bekommen einen roten Mülleimer – abschaltbar unter Einstellungen › Allgemein.</li>
+<li>Umsortieren liest Dokumente nicht mehr doppelt ein; schon entstandene Doppel werden einmalig entfernt (die Dateien bleiben).</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.5/papernothankyou-1.5.zip" length="135324495" type="application/octet-stream" sparkle:edSignature="jvZ3U3hZ/x4LIPIjhJ+A7WzgneOTQZEdnsZ/Xk5OJSrqHA6q8Qc9ApiVaTJRyL0s5xS9eRvFOrd+7/CRbrCADA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-358.delta" sparkle:deltaFrom="358" length="2140158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="km89jc4xk+dPG5niM/hKgOLUhnmRoXSN0iHo9mClUuaeURFsaR79YYr/p00K8686LX8vPoKe4zhEbXOV8dxXDw=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-222.delta" sparkle:deltaFrom="222" length="4750602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PJI/McfQks0cFjWONQiC7iNiK3qYIgwfdnMyb9Q3GcKkwy2nMsSGlRl7ambSZTle1p6ESUIqfPPdluxHBRM3Bw=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-214.delta" sparkle:deltaFrom="214" length="4884914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1ONGC8ein3dzhyILDIOVk9XfwSzaAwwwUk2Fr0jGZNWf/uSr3uFVKlG3ZMcJVcoPhW3pKAV1NFV6iu+Rca/mBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.4</title>
             <pubDate>Sat, 19 Dec 2026 15:09:21 +0100</pubDate>
             <sparkle:version>358</sparkle:version>
@@ -71,47 +96,6 @@
             <sparkle:deltas>
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou222-214.delta" sparkle:deltaFrom="214" length="1739478" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wyXYyrRUTTcJYiP9s7OyARVgPxsIB5F5AhX2bjzYn0oqvyjcNBm4HYHoFn59cfVPeaZotrOUEPWL7vjgnBM1Bw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2</title>
-            <pubDate>Tue, 08 Dec 2026 23:41:06 +0100</pubDate>
-            <sparkle:version>214</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Neu: Finanzen</h3>
-<ul>
-<li>Eigene Seite „Finanzen“ gleich unter „Alle Dokumente“: Bereiche (z. B. je Person), laufende Kosten nach Monat, Jahr und gesamt, auf Knopfdruck alle Monate nebeneinander.</li>
-<li>Oben auf einen Blick: Ausgaben, Einnahmen und was bleibt.</li>
-<li>Verträge lassen sich als „bereits gekündigt“ markieren. Angebote und Vorverträge zählen nicht als Rechnung.</li>
-<li>„Im Blick“ als Tabelle wie in Excel – auf Wunsch als .xlsx-Datei gesichert.</li>
-</ul>
-<h3>Neu: Konten</h3>
-<ul>
-<li>Kontoauszüge als CSV, CAMT oder MT940 einlesen; Umsätze bekommen klare Namen und Kategorien und werden mit deinen Briefen abgeglichen.</li>
-<li>Rückerstattungen werden der passenden Abbuchung zugeordnet.</li>
-<li>Alles bleibt verschlüsselt auf diesem Mac. Die App kann nur lesen.</li>
-</ul>
-<h3>Nummern, Fristen, Steuer</h3>
-<ul>
-<li>Nummern gegliedert wie deine Ordner, Person und Fahrzeug zuerst, nur die wichtigen – ein Klick kopiert, der Rest steckt im Rechtsklick.</li>
-<li>Fristen mit „Läuft ab“ (Ausweis, TÜV …), Kündigungs-Assistent mit fertigem Brief, Kalender-Termin und QR-Code zum Bezahlen.</li>
-<li>Das Steuerpaket bleibt je Jahr gespeichert und führt sich selbst nach – deine Änderungen bleiben.</li>
-</ul>
-<h3>Einlesen und Einordnen</h3>
-<ul>
-<li>E-Mails: Was im Fach in Apple Mail liegt, wird bei jedem Start einmal abgeholt (abschaltbar unter Einstellungen › Allgemein).</li>
-<li>Teilen-Menü, Finder-Dienst „In papernothankyou ablegen“ und eine Schnellsuche von überall (⌥⇧Leertaste).</li>
-<li>Tabellen und Spalten werden viel genauer erkannt – digitale PDFs in Sekunden.</li>
-<li>Absender sicherer erkannt; Gehaltsabrechnungen, Strom, Versicherung & Co. mit festen Feldern.</li>
-<li>„Einfach erklärt“: ein Brief in drei kurzen Sätzen, auf Wunsch vorgelesen.</li>
-</ul>
-<h3>Hilfe und Einstellungen</h3>
-<ul>
-<li>Das „?“ oben rechts startet eine geführte Tour durch die App, die Sprechblase daneben beantwortet Fragen.</li>
-<li>Einstellungen aufgeräumt: Seltenes und Technisches erscheint erst mit „Erweitert“.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.2/papernothankyou-1.2.zip" length="133663187" type="application/octet-stream" sparkle:edSignature="R6gdlZx+4P4d5D+cea2PZxlAoSdSiNskOru/YB9ZIP6nggM+i/rPxpEnS9jIJnj3lWGn0gwPb9rjsrM1DL8QCw=="/>
         </item>
     </channel>
 </rss>
