@@ -3,6 +3,27 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Wed, 23 Dec 2026 17:34:19 +0100</pubDate>
+            <sparkle:version>477</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Eigene Ordner</h3>
+<ul>
+<li>Die KI liest lange Ordnerbeschreibungen jetzt bis 600 Zeichen, auch bei Ordnern mit Unterordnern. Bisher war nach 160 Schluss.</li>
+<li>„Rechnungen“ und „Einkäufe &amp; Belege“ sind keine Pflicht mehr: Gibt es den Ordner nicht, gilt der Vorschlag der KI.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.7.1/papernothankyou-1.7.1.zip" length="137806325" type="application/octet-stream" sparkle:edSignature="NZFoHAWpHg87UIi1skvx1azYrPjNkccLBx2ZSDsiqfe+9G6PJUAUGbZlONEQvXhxrW5mPbCL3GyXkZgqAzKhCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou477-475.delta" sparkle:deltaFrom="475" length="1159554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1NrNB2AVrEsLI/k4yw2mU0DYs59P2pKjyXwT4DdikdBT2QxQGKYrfWKOenytLQ3lMMgWIMnxDW9U7i7EIf5HAg=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou477-393.delta" sparkle:deltaFrom="393" length="5357510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+CwAuHTFAk3Cz9vF30EtQnXNuSHIWus3Qx+YLErd5krov1MRqhxy/l2mgg+/yalgklCmfhw9pev5eJvpxHr3Aw=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou477-368.delta" sparkle:deltaFrom="368" length="6254090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kuRE+YI1bVjSoLyb1LSqkafbOWlX8GA8xM5WaRNIEN8b8D9opFJMuqxncm9fmYipD3/w/CB0qyk6YraQNVUdAg=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou477-358.delta" sparkle:deltaFrom="358" length="6383338" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9gwo1sf/j+BqZW2BPm6ziWbYn3TJN83GvOdoPps6rW/BkYN6YbqXhhCtEeO2sXjoHw3cX3NhHMUvW1RfyrBcCQ=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou477-222.delta" sparkle:deltaFrom="222" length="7856490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9rTalU2RexHQX3Kfow4e3bsrmxjLYe5IJmpI7VcxsLNvbvb/THdbLw7xJF885jnPtTnOd7dXKdfbIoxLjSzOCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.7</title>
             <pubDate>Wed, 23 Dec 2026 16:10:10 +0100</pubDate>
             <sparkle:version>475</sparkle:version>
@@ -62,31 +83,6 @@
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou393-358.delta" sparkle:deltaFrom="358" length="3766646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LalsztZYGubuukNcTN197FIlGJ+mzD7llH0J4/1LMWrIST4dFE+6vPS7BnyIPl75yYfpIdhKS9BDxQYdzMr0DA=="/>
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou393-222.delta" sparkle:deltaFrom="222" length="5941666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CtaFo0Si5dDOCtLZlUrQPkPrtnjQZV0AHYOTdT4yysL8qWMcz6dPPPdflKOjxTWG236keNLBJLtOuFFB62JFAA=="/>
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou393-214.delta" sparkle:deltaFrom="214" length="6072666" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="d/QLrbSwqJRgFsR3ywKxrLhmED/edK5yLH44x2OcMeY2R2DoDS0LjKpX9DAbwwDpYpop8j3Iba5QKajb8jkUCQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5</title>
-            <pubDate>Sun, 20 Dec 2026 01:03:38 +0100</pubDate>
-            <sparkle:version>368</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Ordner mit Claude</h3>
-<ul>
-<li>Einstellungen › Ordner › „Ordner vorschlagen“ öffnet Claude Desktop: Claude macht Vorschläge, du bestätigst sie in der App als neuen Ordnerbaum mit klar markierten Änderungen.</li>
-<li>„Mit Claude neu aufbauen“: Claude fragt Schritt für Schritt alles Nötige ab und schlägt einen ganz neuen Ordnerbaum mit Unterordnern vor.</li>
-<li>Claude sieht nur Ordnernamen, Beschreibungen und wie viele Dokumente darin liegen – keine Dokumente.</li>
-</ul>
-<h3>Dokumente</h3>
-<ul>
-<li>Löschempfehlung: Werbung, leere Seiten und reine Begleitschreiben bekommen einen roten Mülleimer – abschaltbar unter Einstellungen › Allgemein.</li>
-<li>Umsortieren liest Dokumente nicht mehr doppelt ein; schon entstandene Doppel werden einmalig entfernt (die Dateien bleiben).</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.5/papernothankyou-1.5.zip" length="135324495" type="application/octet-stream" sparkle:edSignature="jvZ3U3hZ/x4LIPIjhJ+A7WzgneOTQZEdnsZ/Xk5OJSrqHA6q8Qc9ApiVaTJRyL0s5xS9eRvFOrd+7/CRbrCADA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-358.delta" sparkle:deltaFrom="358" length="2140158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="km89jc4xk+dPG5niM/hKgOLUhnmRoXSN0iHo9mClUuaeURFsaR79YYr/p00K8686LX8vPoKe4zhEbXOV8dxXDw=="/>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-222.delta" sparkle:deltaFrom="222" length="4750602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PJI/McfQks0cFjWONQiC7iNiK3qYIgwfdnMyb9Q3GcKkwy2nMsSGlRl7ambSZTle1p6ESUIqfPPdluxHBRM3Bw=="/>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-214.delta" sparkle:deltaFrom="214" length="4884914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1ONGC8ein3dzhyILDIOVk9XfwSzaAwwwUk2Fr0jGZNWf/uSr3uFVKlG3ZMcJVcoPhW3pKAV1NFV6iu+Rca/mBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
