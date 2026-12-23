@@ -3,6 +3,54 @@
     <channel>
         <title>papernothankyou</title>
         <item>
+            <title>1.7</title>
+            <pubDate>Wed, 23 Dec 2026 16:10:10 +0100</pubDate>
+            <sparkle:version>475</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Kontakte und Finanzen</h3>
+<ul>
+<li>Eine Karte je Kontakt: alle Schreibweisen aus Briefen und vom Konto, dazu Verträge, Briefe, Buchungen und ein Diagramm. Ein Klick auf den Namen öffnet sie, auch aus der Suche.</li>
+<li>Umbenennen, Zusammenführen und Trennen wirken überall und lassen sich widerrufen. Bereiche, Regeln und deine Antworten ziehen mit.</li>
+<li>„Zu klären“ stellt weniger und klarere Fragen. Ein „Nein“ gilt auch für ähnliche Fälle.</li>
+<li>Auffällige Abbuchungen (doppelt, mehr als sonst, neues Abo) bekommen ein rotes Zeichen.</li>
+</ul>
+<h3>Einordnen, Ordner und Regeln</h3>
+<ul>
+<li>Briefe landen sicherer im richtigen Unterordner. Knappe Fälle kommen mit Vorschlägen auf „Prüfen“.</li>
+<li>Regeln stehen als Satz da, Bausteine sind direkt anklickbar. Beim Umbauen von Ordnern geht keine Regel verloren.</li>
+<li>Ordner mit KI vorschlagen: mit Claude oder im Gespräch mit dem Modell auf diesem Mac. Du wählst, was es sehen darf.</li>
+</ul>
+<h3>Einlesen</h3>
+<ul>
+<li>Der Fortschritt zählt die ganze Warteschlange, auch bei eigenen Ordnern.</li>
+<li>Neu einlesen: Das alte Dokument bleibt, bis das neue fertig ist.</li>
+<li>„Stapel-Scans trennen“ ist jetzt von Haus aus aus. Einschalten unter Einstellungen › Allgemein.</li>
+</ul>
+<h3>Fristen</h3>
+<ul>
+<li>Erinnerungen: Uhrzeit und Liste frei wählbar.</li>
+<li>„Alle abhaken“ steht neben „Laut Konto bezahlt“ und fragt vorher nach.</li>
+</ul>
+<h3>Einstellungen, Sicherung und Hilfe</h3>
+<ul>
+<li>Die Einstellungen öffnen sich im Hauptfenster. „Allgemein“ zeigt einen Punkt je Zeile.</li>
+<li>Assistent: Man sieht, welches Modell wo arbeitet, und kann neue Modelle laden.</li>
+<li>Sicherungen enthalten jetzt auch Regeln, Absendergruppen und Basisinfos und lassen sich in der App zurückholen.</li>
+<li>Hilfe per Rechtsklick an jeder Stelle, die Hilfe-Tour lässt sich mit dem X beenden.</li>
+</ul>
+<p>Das Steuerpaket ist vorerst aus der App genommen. Gespeicherte Posten bleiben erhalten.</p>
+]]></description>
+            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.7/papernothankyou-1.7.zip" length="137805957" type="application/octet-stream" sparkle:edSignature="e/FRvSftugDCeRK8ah47DiiCzpxLU1Po9JsioO96AB8PUsdXHUP+2tUQD9ylnOYwW6DQsBVKGZPPKBK69L1DAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou475-393.delta" sparkle:deltaFrom="393" length="5359658" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0b0Ldz6LC3BiGaByZsUgxRhXO4C2YvbME2cY2obZGPaVq9HrJz5vvp1p8qpOe+hz/1+WX8grG7Fde3L2WtwPCg=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou475-368.delta" sparkle:deltaFrom="368" length="6245846" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z/JzywOLBMj9s6glwTfGxRtc9It5t/fZR0lLszaN3eUQ0RHdA9FF7gvaNTaNPDdVGZJratsd0wmlIHuflT0QCg=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou475-358.delta" sparkle:deltaFrom="358" length="6377742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="V2U9wVC7Dz5DqylPAfo+WoqlmuZCTX7sxShDojCwlAcfwvt9KB4RTBOwkq13HVtCYmFYg40s6nDxRYn/9z3aDQ=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou475-222.delta" sparkle:deltaFrom="222" length="7854234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bsVxB6cKxJqt0w2KnqRwR/jVgNwIuSsrizkTFW45A4E9LDev/hFmnLEbEG3OLxFFuhfSYTqfWvJ0hzdHz31jBA=="/>
+                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou475-214.delta" sparkle:deltaFrom="214" length="7954882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VPrxHH63qxVEUnrXCr/MZ/Zp8BbYZZpl9cUdv+aJ62DQ6FKHZpfaDXTR/4r146S8ec/sBlUi6Pv1Sx2zFPqSBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.6</title>
             <pubDate>Mon, 21 Dec 2026 20:39:38 +0100</pubDate>
             <sparkle:version>393</sparkle:version>
@@ -40,47 +88,6 @@
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-222.delta" sparkle:deltaFrom="222" length="4750602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PJI/McfQks0cFjWONQiC7iNiK3qYIgwfdnMyb9Q3GcKkwy2nMsSGlRl7ambSZTle1p6ESUIqfPPdluxHBRM3Bw=="/>
                 <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou368-214.delta" sparkle:deltaFrom="214" length="4884914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1ONGC8ein3dzhyILDIOVk9XfwSzaAwwwUk2Fr0jGZNWf/uSr3uFVKlG3ZMcJVcoPhW3pKAV1NFV6iu+Rca/mBg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.4</title>
-            <pubDate>Sat, 19 Dec 2026 15:09:21 +0100</pubDate>
-            <sparkle:version>358</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/sparetimeprojects/sparetimeprojects.github.io/releases/download/papernothankyou-1.4/papernothankyou-1.4.zip" length="135241962" type="application/octet-stream" sparkle:edSignature="DwtsscfMYsqAcgwxjewTeOeXnlyw8dJScE0U9oY5nEcucTyXUEnuD/GXQLofM4pm5s13k9E5r5ipi4WRXpPmBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou358-222.delta" sparkle:deltaFrom="222" length="4629526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PDki/IlGY4ODiWjEncAhRN9W9fInUDcjpCuDvTF/rqBWkV2FKA6SF8upkufowg1Mkg2YNlc99pzk2LCMwnIjCQ=="/>
-                <enclosure url="https://sparetimeprojects.github.io/papernothankyou/updates/papernothankyou358-214.delta" sparkle:deltaFrom="214" length="4773018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VtFccd0RpfQiupSYZBhqjdnzJneM7DgRKvJgDt837qQMEMLgAqGV+vlV4NPWquNGED9+bTtzu4yio4mWtmO7BA=="/>
-            </sparkle:deltas>
-            <description><![CDATA[<h3>Finanzen</h3>
-<ul>
-<li>Übersicht mit zwei Blöcken: Einnahmen (dauerhaft, sonstige) und Ausgaben (feste Kosten, weitere Ausgaben) – jeder Posten lässt sich aufklappen.</li>
-<li>Briefe und Buchungen zählen gleich: Ein Brief mit seiner Abbuchung ist ein Eintrag, vorne zeigen zwei kleine Zeichen, was vorhanden ist.</li>
-<li>Ein Klick auf einen Namen öffnet seine Serie – auch bei Filialen mit verschiedenen Schreibweisen. Serien lassen sich dauerhaft trennen.</li>
-<li>Monatsansicht zeigt nur, was in diesem Monat war. Briefe zählen im Monat ihres Datums; Verteilen auf den Abrechnungszeitraum gibt es auf Wunsch im Serien-Fenster.</li>
-<li>Neuer Reiter „Aufschlüsselung“: Ein Klick auf eine Kategorie zeigt sie gesammelt je Händler oder als einzelne Umsätze, zuletzt „In Umsätze zeigen“.</li>
-<li>Rechnung teilen: Rückzahlungen einer Ausgabe zuordnen – dann zählt nur dein Anteil, und Rückzahlungen gelten nicht als Einnahme.</li>
-<li>Leichte Streifen zum Verfolgen der Zeilen, flüssigeres Aufklappen.</li>
-</ul>
-<h3>Dokumente</h3>
-<ul>
-<li>Neue Angaben-Leiste: Absender und Titel eintippen mit passenden Vorschlägen, Ordner als Baum, „Speichern &amp; einsortieren“ (⌘S).</li>
-<li>Übersicht mit Kennzahl-Kacheln; Unterordner können zu Objekten mit eigener Übersicht werden.</li>
-<li>Ein Dokument kann zusätzlich in anderen Ordnern erscheinen (Rechtsklick › Auch zeigen in).</li>
-<li>Gescannte Seiten werden automatisch richtig herum gedreht und auf A4-Breite gebracht.</li>
-<li>Vertragsverlauf mit allen Briefen eines Vertrags, Preiserhöhungen als kleine Kapsel.</li>
-</ul>
-<h3>Konten und Sicherheit</h3>
-<ul>
-<li>Bank verbinden: die richtige Adresse der Bank wird nach der Bankleitzahl von selbst eingetragen.</li>
-<li>Sicherungen wahlweise verschlüsselt; viele weitere Schutzmaßnahmen beim Einlesen, Teilen und Löschen.</li>
-</ul>
-<h3>Außerdem</h3>
-<ul>
-<li>Einstellungen im Kachel-Design, Kündigung per Mail oder als Brief nach DIN 5008.</li>
-<li>Trenner ziehen läuft ruhig und ohne Ruckeln; schmale Listen weichen sauber aus.</li>
-</ul>
-]]></description>
         </item>
     </channel>
 </rss>
